@@ -28,4 +28,4 @@
 - [mac-dev-setup](https://github.com/parsamivehchi/mac-dev-setup) - set up, back up and restore a development Mac. MIT.
 - [tps.sh](https://github.com/parsamivehchi/tps.sh) - local models against the Claude API: speed, quality and cost. PolyForm Noncommercial 1.0.0.
 - [netbar](https://github.com/parsamivehchi/netbar) - the menu bar monitor. PolyForm Noncommercial 1.0.0.
-- [battcal](https://github.com/parsamivehchi/battcal) - the battery cycler. PolyForm Noncommercial 1.0.0.
+- [battcal](https://mivehchi.app/battcal/) - the battery cycler. PolyForm Noncommercial 1.0.0.
