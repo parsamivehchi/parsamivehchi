@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://orb.mivehchi.workers.dev/orb.png?v=1" width="160" height="160" alt="Colourful circular artwork" />
+</p>
+
 <h2 align="center">Parsa Mivehchi</h2>
 
 <p align="center"><b>Engineer-in-Training. Developer.</b></p>
