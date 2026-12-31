@@ -1,0 +1,13 @@
+name: Public privacy
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if a commercial venture appears in public output
+        run: python3 scripts/check_public_privacy.py
